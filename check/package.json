@@ -1,0 +1,8 @@
+{
+  "name": "todo-app-check",
+  "version": "1.0.0",
+  "description": "Script to verify todo app dependencies",
+  "scripts": {
+    "check": "node check-dependencies.js"
+  }
+}
